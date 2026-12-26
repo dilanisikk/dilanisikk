@@ -31,7 +31,7 @@ I'm a final-year Computer Engineering student at **Yaşar University**. I work w
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🤖 <a href="https://github.com/USERNAME/izbot-chatbot-for-IZSU-">izbot</a></h4>
+      <h4>🤖 <a href="https://github.com/dilanisikk/izbot-chatbot-for-IZSU-">izbot</a></h4>
       Internal chatbot for İZSU (internship). Hybrid <b>RAG + Text-to-SQL</b> architecture with an intent router.<br><br>
       <code>Python</code> <code>Qdrant</code> <code>PostgreSQL</code> <code>BGE-M3</code> <code>Ollama</code> <code>Docker</code>
     </td>
@@ -48,7 +48,7 @@ I'm a final-year Computer Engineering student at **Yaşar University**. I work w
       <code>Python</code> <code>AI</code> <code>AIS data</code>
     </td>
     <td width="50%" valign="top">
-      <h4>📊 <a href="https://github.com/USERNAME/social-media-sentiment-analysis">Social Media Sentiment Analysis</a></h4>
+      <h4>📊 <a href="https://github.com/dilanisikk/social-media-sentiment-analysis">Social Media Sentiment Analysis</a></h4>
       Full ML workflow on an imbalanced synthetic dataset: leak-free pipeline, model selection, tuning and complexity analysis. Random Forest, 88% accuracy.<br><br>
       <code>scikit-learn</code> <code>pandas</code> <code>Colab</code>
     </td>
