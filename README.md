@@ -1,16 +1,116 @@
-## Hi there 👋
+<!-- GitHub profile README: put this file in a repository named exactly like your username (USERNAME/USERNAME) -->
 
-<!--
-**dilanisikk/dilanisikk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Dilan Işık 👋</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  <b>Computer Engineering student · Embedded Systems + AI · Neurotechnology</b><br>
+  <sub>📍 İzmir, Türkiye</sub>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+---
+
+### 🧠 About me
+
+I'm a final-year Computer Engineering student at **Yaşar University**. I work where **hardware meets intelligence**: writing firmware for real devices, processing sensor signals and bringing machine learning onto them.
+
+- 🔌 **Focus:** embedded systems, embedded AI and signal processing
+- 🧬 **Direction:** biomedical devices, neurotechnology and brain–computer interfaces
+- 🔬 **Research:** predicting MCI → Alzheimer's disease conversion from brain MRI (ADNI)
+- 🎓 **Next step:** a master's degree in Germany
+- 💬 **Ask me about:** autonomous UAVs, RAG systems, sensor data, ML pipelines
+
+---
+
+### 🚀 Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🤖 <a href="https://github.com/USERNAME/izbot-chatbot-for-IZSU-">izbot</a></h4>
+      Internal chatbot for İZSU (internship). Hybrid <b>RAG + Text-to-SQL</b> architecture with an intent router.<br><br>
+      <code>Python</code> <code>Qdrant</code> <code>PostgreSQL</code> <code>BGE-M3</code> <code>Ollama</code> <code>Docker</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>✈️ Autonomous UAV</h4>
+      Autonomous drone software that completed every mission in the TEKNOFEST specification: waypoint following, autonomous landing, QR code reading and detecting other UAVs with image processing.<br><br>
+      <code>Python</code> <code>Computer Vision</code> <code>Autonomy</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🚢 AI Captain · iMarine Hackathon</h4>
+      Team <b>Freebird</b>: an AI captain that navigates a tanker through the Istanbul Strait from south to north, using real AIS data.<br><br>
+      <code>Python</code> <code>AI</code> <code>AIS data</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📊 <a href="https://github.com/USERNAME/social-media-sentiment-analysis">Social Media Sentiment Analysis</a></h4>
+      Full ML workflow on an imbalanced synthetic dataset: leak-free pipeline, model selection, tuning and complexity analysis. Random Forest, 88% accuracy.<br><br>
+      <code>scikit-learn</code> <code>pandas</code> <code>Colab</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛰️ Distributed Anomaly Detection Network</h4>
+      Zero-data-based distributed anomaly detection network, developed for the <b>EFES 2026</b> competition.<br><br>
+      <code>Distributed systems</code> <code>Anomaly detection</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌊 Underwater Ecosystem Mapping</h4>
+      An underwater embedded system for mapping the underwater ecosystem (course project).<br><br>
+      <code>Embedded</code> <code>Sensors</code>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🏆 Achievements
+
+- 🥇 **Top-100 finalist (ranked 7th)**, Gazi University *"100 AI Project Ideas for the 100th Year"* competition
+- 🛰️ **EFES 2026** competition participant
+
+---
+
+### 🛠️ Tech stack
+
+**Embedded & hardware**<br>
+<img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C">
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+<img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino">
+<img src="https://img.shields.io/badge/ARM-0091BD?style=flat-square&logo=arm&logoColor=white" alt="ARM">
+<img src="https://img.shields.io/badge/MIPS%20%2F%20x86%20Assembly-555555?style=flat-square" alt="MIPS / x86 Assembly">
+
+**AI & data**<br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
+
+**Backend & tools**<br>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" alt="Qdrant">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" alt="Google Colab">
+
+---
+
+### 📈 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&hide_border=true" alt="Top languages">
+</p>
+
+---
+
+<p align="center">
+  <i>Building devices that understand the body, one signal at a time.</i>
+</p>
