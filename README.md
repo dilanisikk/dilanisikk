@@ -61,7 +61,7 @@ I'm a final-year Computer Engineering student at **Yaşar University**. I work w
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/dilanisikk/underwater-ecosystem-mapping-and-analysis">🌊 Underwater Ecosystem Mapping</h4>
-      An underwater embedded system for mapping the underwater ecosystem (course project).<br><br>
+      An embedded underwater ecosystem mapping and species prediction system. It measures environmental parameters such as temperature, depth, light and water current across different locations, classifies each location into an ecological zone in real time, predicts which species could live there and logs the data to an SD card for 2D depth maps.<br><br>
       <code>Embedded</code> <code>Sensors</code>
     </td>
   </tr>
