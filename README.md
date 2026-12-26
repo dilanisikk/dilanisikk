@@ -43,7 +43,7 @@ I'm a final-year Computer Engineering student at **Yaşar University**. I work w
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🚢 AI Captain · iMarine Hackathon</h4>
+      <h4> <a href="https://github.com/EmreDagli02/freebird-autonomous-tanker-captain">🚢 AI Captain · iMarine Hackathon</h4>
       Team <b>Freebird</b>: an AI captain that navigates a tanker through the Istanbul Strait from south to north, using real AIS data.<br><br>
       <code>Python</code> <code>AI</code> <code>AIS data</code>
     </td>
