@@ -55,8 +55,8 @@ I'm a final-year Computer Engineering student at **Yaşar University**. I work w
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🛰️ Distributed Anomaly Detection Network</h4>
-      Zero-data-based distributed anomaly detection network, developed for the <b>EFES 2026</b> competition.<br><br>
+      <h4>  <a href="https://github.com/dilanisikk/rock-vs.-metal">rock vs. metal</h4>
+      Music genre classification is a core task in Music Information Retrieval (MIR). By distinguishing two genres from the GTZAN collection, this project exercises the full DSP pipeline taught in EEE 4531: loading and inspecting audio, extracting time-frequency features, and comparing the discriminative power of different feature sets and classifiers<br><br>
       <code>Distributed systems</code> <code>Anomaly detection</code>
     </td>
     <td width="50%" valign="top">
