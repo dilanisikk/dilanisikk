@@ -60,7 +60,7 @@ I'm a final-year Computer Engineering student at **Yaşar University**. I work w
       <code>Distributed systems</code> <code>Anomaly detection</code>
     </td>
     <td width="50%" valign="top">
-      <h4>🌊 Underwater Ecosystem Mapping</h4>
+      <h4><a href="https://github.com/dilanisikk/underwater-ecosystem-mapping-and-analysis">🌊 Underwater Ecosystem Mapping</h4>
       An underwater embedded system for mapping the underwater ecosystem (course project).<br><br>
       <code>Embedded</code> <code>Sensors</code>
     </td>
@@ -102,7 +102,9 @@ I'm a final-year Computer Engineering student at **Yaşar University**. I work w
 
 
 ---
-
+> [!NOTE]
+> Since my previous GitHub account was unexpectedly suspended, some projects may have a few missing files. However, all projects are my own work.
+> 
 <p align="center">
   <i>Building devices that understand the body, one signal at a time.</i>
 </p>
